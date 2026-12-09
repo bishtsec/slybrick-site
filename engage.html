@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Start an engagement | Slybrick</title>
+<meta name="description" content="Tell Slybrick what you need: defense, pentesting, auditing or something else. Answer a few questions, check the message, send it.">
+<meta name="theme-color" content="#232428">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://slybrick.com/engage.html">
+<link rel="icon" type="image/svg+xml" href="assets/slybrick-favicon.svg">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="engage.css">
+</head>
+<body class="eng-page">
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="./"><img class="lockup" src="assets/slybrick-lockup-reversed.svg" width="196" height="26" alt="Slybrick"><img class="markonly" src="assets/slybrick-mark-reversed.svg" width="32" height="26" alt="Slybrick"></a>
+  <nav aria-label="Main">
+    <a href="./">Home</a>
+    <a href="./#about">About</a>
+    <a href="./engage.html" aria-current="true">Engagement</a>
+  </nav>
+</header>
+
+<main class="eng" id="content" tabindex="-1">
+  <p class="label"><span class="chip"></span>Engagement</p>
+  <h1>Start an engagement.</h1>
+  <p class="lead">Pick what you need. Answer a few questions on the left and the message on the right writes itself. Change any word you like, then send it. It goes straight to Aditya's inbox here, not to an email app.</p>
+
+  <div class="tabs" role="tablist" aria-label="What do you need?">
+    <button type="button" role="tab" id="tab-defense" aria-controls="work" data-tab="defense" style="--c:#5b9bff"><span class="chip"></span>Defense</button>
+    <button type="button" role="tab" id="tab-pentesting" aria-controls="work" data-tab="pentesting" style="--c:#ff4d4f"><span class="chip"></span>Pentesting</button>
+    <button type="button" role="tab" id="tab-auditing" aria-controls="work" data-tab="auditing" style="--c:#4fd6a4"><span class="chip"></span>Auditing</button>
+    <button type="button" role="tab" id="tab-other" aria-controls="work" data-tab="other" style="--c:#ffb627"><span class="chip"></span>Other</button>
+  </div>
+  <p class="blurb" id="blurb"></p>
+
+  <form id="eng" novalidate>
+    <div class="work" id="work" role="tabpanel">
+      <section class="ask" aria-labelledby="ask-h">
+        <h2 id="ask-h" class="sr">Your answers</h2>
+        <div id="fields"></div>
+      </section>
+
+      <section class="msg" aria-labelledby="msg-h">
+        <h2 id="msg-h" class="sr">Your message</h2>
+        <div class="composer">
+          <div class="hdr">
+            <p class="row"><span class="k">To</span><span class="v">Aditya Bisht, Slybrick</span></p>
+            <label class="row" for="subject"><span class="k">Subject</span><input id="subject" type="text" maxlength="200" autocomplete="off"></label>
+          </div>
+          <label class="sr" for="body">Message</label>
+          <textarea id="body" maxlength="6000" spellcheck="true"></textarea>
+          <div class="hp" aria-hidden="true"><label>Leave this empty<input id="hp" name="hp" type="text" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore="true"></label></div>
+          <div class="bar">
+            <p class="state" id="state" role="status" aria-live="polite"></p>
+            <button type="button" class="link" id="refill" hidden>Refill from my answers</button>
+          </div>
+          <div class="fallback" id="fallback" hidden>
+            <p>It could not be delivered from here, and nothing was lost. Copy the message and send it to <strong>bisht@slybrick.com</strong>.</p>
+            <button type="button" class="link" id="copy">Copy message</button>
+          </div>
+          <div class="send">
+            <p class="fine">Sending saves this message and the contact you gave in our inbox, and nothing else. We read it and reply within a business day. <a href="./privacy.html">Privacy</a></p>
+            <button type="submit" class="btn" id="send">Send message</button>
+          </div>
+          <p class="fine warn" id="scopenote">Nothing on this site is permission to test anything. Testing starts only after a signed scope. Do not put passwords or keys in this message.</p>
+        </div>
+      </section>
+    </div>
+  </form>
+
+  <section id="sent" class="sent" hidden aria-live="polite" tabindex="-1">
+    <p class="label"><span class="chip"></span>Sent</p>
+    <h2>Message sent.</h2>
+    <p class="lead" id="sentmsg"></p>
+    <div class="actions">
+      <a class="btn" href="./">Back to the site</a>
+      <button type="button" class="link" id="another">Send another</button>
+    </div>
+  </section>
+</main>
+
+<footer class="eng-foot">
+  <p class="fine">&copy; 2026 Slybrick. Run by Aditya Bisht, India.</p>
+  <nav class="legal" aria-label="Legal">
+    <a href="./privacy.html">Privacy</a>
+    <a href="./terms.html">Terms</a>
+    <a href="./disclosure.html">Disclosure</a>
+  </nav>
+</footer>
+
+<script src="engage-config.js"></script>
+<script src="engage.js"></script>
+</body>
+</html>
