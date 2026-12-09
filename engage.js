@@ -489,8 +489,19 @@
     loadedAt = Date.now(); say('', false); fallback(false); pick(cur.id, false);
   });
 
-  /* ───────── go ───────── */
-  var start = (location.hash || '').slice(1);
+  /* ───────── go ─────────
+     A link from the home page can carry ?for=web (and so on): open that tab with the matching answer already chosen. */
+  var PRESETS = {
+    web:      ['pentesting', 'kind',  'A web application'],
+    api:      ['pentesting', 'kind',  'An API'],
+    mobile:   ['pentesting', 'kind',  'A mobile app (Android or iOS)'],
+    review:   ['auditing',   'what',  'Source code'],
+    retest:   ['auditing',   'what',  'A retest after a fix or an earlier report'],
+    research: ['other',      'topic', 'Vulnerability research against our stack']
+  };
+  var preset = PRESETS[new URLSearchParams(location.search).get('for')];
+  if (preset) answers[preset[0]][preset[1]] = preset[2];
+  var start = preset ? preset[0] : (location.hash || '').slice(1);
   pick(TABS.some(function (t) { return t.id === start; }) ? start : TABS[0].id, false);
   window.addEventListener('hashchange', function () {
     var h = location.hash.slice(1);
