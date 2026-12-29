@@ -3,297 +3,71 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Slybrick | One clever brick.</title>
-<meta name="description" content="Slybrick is a security studio working three lanes: pentesting, defense auditing and bug hunting — run by a researcher with 5 public CVEs and 160+ coordinated-disclosure reports.">
-<meta name="theme-color" content="#232428">
-<meta name="color-scheme" content="dark">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Slybrick">
-<meta property="og:url" content="https://slybrick.com/">
-<meta property="og:title" content="Slybrick | One clever brick.">
-<meta property="og:description" content="A security studio in three lanes: pentesting, defense auditing and bug hunting.">
-<meta name="twitter:card" content="summary">
+<title>Slybrick | We run Walmart.com stores for small brands</title>
+<meta name="description" content="We add the products missing from your Walmart store, fix the pages that are wrong and watch the orders.">
 <link rel="canonical" href="https://slybrick.com/">
-<link rel="icon" type="image/svg+xml" href="assets/slybrick-favicon.svg">
-<link rel="stylesheet" href="site.css">
-<script>document.documentElement.className += ' js';</script>
+<link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+<link rel="stylesheet" href="./assets/site.css?v=13">
 </head>
-<body>
-<a class="skip" href="#content">Skip to content</a>
-
-<!-- fixed stage: graphite backdrop, the three.js shape (scene.js), film grain -->
-<div id="stage" aria-hidden="true"><canvas id="bg"></canvas><canvas id="gl"></canvas><div id="grain"></div></div>
-
-<header class="top">
-  <a class="brand" href="#top"><img class="lockup" src="assets/slybrick-lockup-reversed.svg" width="196" height="26" alt="Slybrick"><img class="markonly" src="assets/slybrick-mark-reversed.svg" width="32" height="26" alt="Slybrick"></a>
-  <nav aria-label="Main">
-    <a class="lane-link" data-lane="pentest" href="#pentesting"><span class="chip"></span>Pentesting</a>
-    <a class="lane-link" data-lane="defense" href="#defense"><span class="chip"></span>Defense auditing</a>
-    <a class="lane-link" data-lane="bughunt" href="#bug-hunting"><span class="chip"></span>Bug hunting</a>
-    <a href="#about">About</a>
-    <a href="./engage.html">Engagement</a>
-  </nav>
-</header>
-
-<main id="content">
-
-  <section class="sec hero" id="top" data-lane="home" data-form="home" aria-labelledby="h-hero">
-    <div class="in">
-      <p class="label reveal">A security studio</p>
-      <h1 id="h-hero" class="reveal" style="--d:1">One clever brick.</h1>
-      <p class="lead reveal" style="--d:2">Slybrick looks for the loose brick: the one check a product forgot to make. We work three lanes, and the shape beside this text changes with each one.</p>
-      <ul class="tags reveal" style="--d:3" aria-label="The three lanes">
-        <li class="label" style="--c: var(--pentest)"><span class="chip"></span>Pentesting</li>
-        <li class="label" style="--c: var(--defense)"><span class="chip"></span>Defense auditing</li>
-        <li class="label" style="--c: var(--bughunt)"><span class="chip"></span>Bug hunting</li>
-      </ul>
-      <div class="actions reveal" style="--d:4">
-        <a class="btn" href="#pentesting">Start at lane one</a>
-        <a class="link" href="./engage.html">Start an engagement</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ───────── lane 1 · pentesting · red · the shape breaks open ───────── -->
-  <section class="sec lane" id="pentesting" data-lane="pentest" data-form="pentest" aria-labelledby="h-pen">
-    <div class="in">
-      <p class="lane-head reveal"><span class="lane-no">01</span><span class="lane-name">Pentesting</span></p>
-      <h2 id="h-pen" class="reveal" style="--d:1">We come at it the way an attacker would.</h2>
-      <p class="lead reveal" style="--d:2">Hand testing against something that ships. No scanner run dressed up as a report — every finding arrives as a request, a response, and what the attacker walks away with.</p>
-
-      <ul class="lines">
-        <li class="card reveal">
-          <div class="row">
-            <svg class="wall" viewBox="0 0 160 130" width="64" height="52" shape-rendering="crispEdges" aria-hidden="true"><path fill="#f4f8ff" d="M10 10h50v20h-50zM70 10h50v20h-50zM10 40h20v20h-20zM40 40h50v20h-50zM100 40h20v20h-20zM10 70h50v20h-50zM10 100h20v20h-20zM40 100h50v20h-50zM100 100h20v20h-20z"/><path style="fill:var(--c)" d="M100 70h50v20h-50z"/></svg>
-            <p class="label"><span class="chip"></span>Web</p>
-          </div>
-          <h3>Web application testing</h3>
-          <p class="txt">Login and session handling, who is allowed to see what, the business rules underneath, and anywhere user input reaches an interpreter.</p>
-          <a class="link" href="./engage.html?for=web#pentesting">Talk to us about web testing</a>
-        </li>
-
-        <li class="card reveal" style="--d:1">
-          <div class="row">
-            <svg class="wall" viewBox="0 0 160 130" width="64" height="52" shape-rendering="crispEdges" aria-hidden="true"><path fill="#f4f8ff" d="M10 10h50v20h-50zM70 10h50v20h-50zM10 40h20v20h-20zM40 40h50v20h-50zM100 40h20v20h-20zM10 70h50v20h-50zM10 100h20v20h-20zM40 100h50v20h-50zM100 100h20v20h-20z"/><path style="fill:var(--c)" d="M100 70h50v20h-50z"/></svg>
-            <p class="label"><span class="chip"></span>API</p>
-          </div>
-          <h3>API security testing</h3>
-          <p class="txt">REST, GraphQL and gRPC. Object-level access control, fields the client was never meant to set, rate limits, and data that comes back to the wrong caller.</p>
-          <a class="link" href="./engage.html?for=api#pentesting">Talk to us about APIs</a>
-        </li>
-
-        <li class="card reveal" style="--d:2">
-          <div class="row">
-            <svg class="wall" viewBox="0 0 160 130" width="64" height="52" shape-rendering="crispEdges" aria-hidden="true"><path fill="#f4f8ff" d="M10 10h50v20h-50zM70 10h50v20h-50zM10 40h20v20h-20zM40 40h50v20h-50zM100 40h20v20h-20zM10 70h50v20h-50zM10 100h20v20h-20zM40 100h50v20h-50zM100 100h20v20h-20z"/><path style="fill:var(--c)" d="M100 70h50v20h-50z"/></svg>
-            <p class="label"><span class="chip"></span>Mobile</p>
-          </div>
-          <h3>Mobile application testing</h3>
-          <p class="txt">Android and iOS. Exported components and IPC, secrets shipped inside the binary, and the checks a client trusts the server to make and the server never does.</p>
-          <a class="link" href="./engage.html?for=mobile#pentesting">Talk to us about mobile</a>
-        </li>
-      </ul>
-
-      <p class="note reveal">Testing happens only under a signed scope and authorization. Nothing destructive, nothing denial-of-service, nothing out of scope.</p>
-    </div>
-  </section>
-
-  <!-- ───────── lane 2 · defense auditing · blue · the shape reforms into layers ───────── -->
-  <section class="sec lane" id="defense" data-lane="defense" data-form="defense" aria-labelledby="h-def">
-    <div class="in">
-      <p class="lane-head reveal"><span class="lane-no">02</span><span class="lane-name">Defense auditing</span></p>
-      <h2 id="h-def" class="reveal" style="--d:1">We read the controls, then check the fix held.</h2>
-      <p class="lead reveal" style="--d:2">The other half of the job: not where it breaks, but whether the thing meant to stop it is actually in the path. Source first, then the fix, then every path beside the fix.</p>
-
-      <ul class="lines">
-        <li class="card reveal">
-          <div class="row">
-            <svg class="wall" viewBox="0 0 160 130" width="64" height="52" shape-rendering="crispEdges" aria-hidden="true"><path fill="#f4f8ff" d="M10 10h50v20h-50zM70 10h50v20h-50zM10 40h20v20h-20zM40 40h50v20h-50zM100 40h20v20h-20zM10 70h50v20h-50zM10 100h20v20h-20zM40 100h50v20h-50zM100 100h20v20h-20z"/><path style="fill:var(--c)" d="M100 70h50v20h-50z"/></svg>
-            <p class="label"><span class="chip"></span>Source review</p>
-          </div>
-          <h3>Source code review</h3>
-          <p class="txt">Reading the code for the decisions a scanner cannot see — trust boundaries, deserialization, crypto use, and access checks that run too late to matter.</p>
-          <a class="link" href="./engage.html?for=review#auditing">Talk to us about review</a>
-        </li>
-
-        <li class="card reveal" style="--d:1">
-          <div class="row">
-            <svg class="wall" viewBox="0 0 160 130" width="64" height="52" shape-rendering="crispEdges" aria-hidden="true"><path fill="#f4f8ff" d="M10 10h50v20h-50zM70 10h50v20h-50zM10 40h20v20h-20zM40 40h50v20h-50zM100 40h20v20h-20zM10 70h50v20h-50zM10 100h20v20h-20zM40 100h50v20h-50zM100 100h20v20h-20z"/><path style="fill:var(--c)" d="M100 70h50v20h-50z"/></svg>
-            <p class="label"><span class="chip"></span>Retest</p>
-          </div>
-          <h3>Retests after a fix</h3>
-          <p class="txt">A fix that closes one path often leaves its siblings open. After the fix ships we check the fix and every neighbouring path, so the class is closed and not the instance.</p>
-          <a class="link" href="./engage.html?for=retest#auditing">Talk to us about a retest</a>
-        </li>
-      </ul>
-
-      <p class="label reveal" style="margin-top:34px"><span class="chip"></span>How an engagement runs</p>
-      <ul class="idea">
-        <li class="reveal" style="--d:1">
-          <p class="label"><span class="chip"></span>Stage 1 · Scope and authorization</p>
-          <p class="big">We agree what is in play, in writing. No testing without a signed scope.</p>
-        </li>
-        <li class="reveal" style="--d:2">
-          <p class="label"><span class="chip"></span>Stage 2 · Manual testing</p>
-          <p class="big">Hand testing against auth, access control, business logic and injection.</p>
-        </li>
-        <li class="reveal" style="--d:3">
-          <p class="label"><span class="chip"></span>Stage 3 · Proof and escalation</p>
-          <p class="big">Every finding gets a working proof, then is pushed to its real worst case before it is written up.</p>
-        </li>
-        <li class="reveal" style="--d:4">
-          <p class="label"><span class="chip"></span>Stage 4 · Report and retest</p>
-          <p class="big">Reproduction steps, impact, and a fix to aim at. We retest once you have shipped it.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ───────── lane 3 · bug hunting · yellow · the wall under the lens ───────── -->
-  <section class="sec lane" id="bug-hunting" data-lane="bughunt" data-form="bughunt" aria-labelledby="h-bug">
-    <div class="in">
-      <p class="lane-head reveal"><span class="lane-no">03</span><span class="lane-name">Bug hunting</span></p>
-      <h2 id="h-bug" class="reveal" style="--d:1">Live research, on vendors who ship.</h2>
-      <p class="lead reveal" style="--d:2">Our testing comes out of a hunt that never stops. Research aimed at a stack rather than a checklist: new bugs, and patches that closed one path while leaving its siblings open. Reported through coordinated disclosure, every time.</p>
-
-      <ul class="lines">
-        <li class="card reveal">
-          <div class="row">
-            <svg class="wall" viewBox="0 0 160 130" width="64" height="52" shape-rendering="crispEdges" aria-hidden="true"><path fill="#f4f8ff" d="M10 10h50v20h-50zM70 10h50v20h-50zM10 40h20v20h-20zM40 40h50v20h-50zM100 40h20v20h-20zM10 70h50v20h-50zM10 100h20v20h-20zM40 100h50v20h-50zM100 100h20v20h-20z"/><path style="fill:var(--c)" d="M100 70h50v20h-50z"/></svg>
-            <p class="label"><span class="chip"></span>Research</p>
-          </div>
-          <h3>Research and CVE discovery</h3>
-          <p class="txt">Vulnerability research against products we do not own a login to, taken to a vendor advisory and a CVE where the vendor issues one.</p>
-          <a class="link" href="./engage.html?for=research#other">Talk to us about research</a>
-        </li>
-      </ul>
-
-      <p class="label reveal" id="track" style="margin-top:34px"><span class="chip"></span>What the hunt has produced</p>
-      <ul class="stats reveal" style="--d:1">
-        <li class="stat"><p class="num">5</p><p class="cap">public CVEs — one in Zabbix, four in GoCD</p></li>
-        <li class="stat"><p class="num">160+</p><p class="cap">coordinated-disclosure reports filed</p></li>
-        <li class="stat"><p class="num">44+</p><p class="cap">programs and vendor VRPs tested</p></li>
-        <li class="stat"><p class="num">9</p><p class="cap">accepted P2 findings on Bugcrowd</p></li>
-      </ul>
-
-      <div class="rank reveal">
-        <p class="label"><span class="chip"></span>Bugcrowd · October 2026</p>
-        <p class="big">Top 14 in India and Top 36 worldwide in P1/P2, and Top 50 worldwide across all categories.</p>
-      </div>
-
-      <p class="lead reveal" style="margin-top:24px"><span class="mono">CVE-2026-59786</span> — Zabbix Server and Proxy, fixed in 7.0.29 / 7.4.13. <a class="link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-59786" rel="noopener">Record on NVD</a>.</p>
-      <p class="lead reveal" style="margin-top:12px"><span class="mono">CVE-2026-52740 / 52742 / 52743 / 52744</span> — four authorization bypasses in GoCD, fixed in 26.1.0. <a class="link" href="https://github.com/gocd/gocd/security/advisories?state=published" rel="noopener">GoCD advisories</a>.</p>
-
-      <p class="label reveal" style="margin-top:28px"><span class="chip"></span>Vendors who have acknowledged or paid our reports</p>
-      <ul class="ack reveal">
-        <li>Zabbix</li><li>Google OSS-VRP</li><li>Gliffy</li><li>HYPR</li><li>Affirm</li><li>GoCD</li><li>SingleStore</li><li>Sendcloud</li><li>Remitly</li>
-      </ul>
-
-      <p class="note reveal">The full research record — disclosures, method notes and profile links — lives at <a class="link" href="https://bishtsec.com" rel="noopener">bishtsec.com</a>.</p>
-    </div>
-  </section>
-
-  <section class="sec" id="open-source" data-lane="home" data-form="home" aria-labelledby="h-os">
-    <div class="in">
-      <p class="label reveal"><span class="chip"></span>Open source</p>
-      <h2 id="h-os" class="reveal" style="--d:1">Tools we build, and give back.</h2>
-      <p class="lead reveal" style="--d:2">We write our own tooling for our own hunts, and open-source what helps other researchers.</p>
-
-      <ul class="idea">
-        <li class="reveal" style="--d:2">
-          <p class="label"><span class="chip"></span>hunt-rig</p>
-          <p class="big">A reproducible hunting-workstation installer — a fresh machine is engagement-ready in one run.</p>
-        </li>
-      </ul>
-
-      <!-- TODO(Aditya): point this at the exact public repo once it is published; links to the GitHub profile for now. -->
-      <div class="actions reveal">
-        <a class="btn" href="https://github.com/cherry-bisht" rel="noopener">Our tools on GitHub</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="about" data-lane="home" data-form="home" aria-labelledby="h-about">
-    <div class="in">
-      <p class="label reveal"><span class="chip"></span>About</p>
-      <h2 id="h-about" class="reveal" style="--d:1">Who runs Slybrick.</h2>
-      <p class="lead reveal" style="--d:2">Slybrick is run by Aditya Bisht, an offensive security researcher based in India (IST, UTC+5:30).</p>
-      <p class="txt reveal" style="--d:3; margin-top:16px; font-size:16px">He works authorization boundaries — BOLA/IDOR and cross-tenant isolation — sanitizer-bypass stored XSS, and the protocol seams where two components disagree about identity. He also ships production software, which is where most of the attack intuition comes from.</p>
-
-      <ul class="idea">
-        <li class="reveal" style="--d:2">
-          <p class="label"><span class="chip"></span>How we operate</p>
-          <p class="big">Authorized programs only. No out-of-scope testing, and no destructive or denial-of-service traffic.</p>
-        </li>
-        <li class="reveal" style="--d:3">
-          <p class="label"><span class="chip"></span>On real data</p>
-          <p class="big">The moment real personal data appears, we stop, record it, and report — never copy it, never publish it.</p>
-        </li>
-      </ul>
-
-      <p class="note reveal">Full profile, disclosures and public links: <a class="link" href="https://bishtsec.com" rel="noopener">bishtsec.com</a>.</p>
-    </div>
-  </section>
-
-  <section class="sec" id="idea" data-lane="home" data-form="home" aria-labelledby="h-idea">
-    <div class="in">
-      <p class="label reveal"><span class="chip"></span>The idea</p>
-      <h2 id="h-idea" class="reveal" style="--d:1">Every wall has one brick that behaves differently.</h2>
-
-      <ul class="idea">
-        <li class="reveal" style="--c: var(--pentest); --d:2">
-          <p class="label"><span class="chip"></span>Lane one · we break it</p>
-          <p class="big">The way an attacker would, one request at a time.</p>
-        </li>
-        <li class="reveal" style="--c: var(--defense); --d:3">
-          <p class="label"><span class="chip"></span>Lane two · we check the guard</p>
-          <p class="big">Whether the control meant to stop it is actually in the path.</p>
-        </li>
-        <li class="reveal" style="--c: var(--bughunt); --d:4">
-          <p class="label"><span class="chip"></span>Lane three · we go hunting</p>
-          <p class="big">The one check a product forgot to make, in something nobody has looked at yet.</p>
-        </li>
-      </ul>
-
-      <p class="fine reveal">The name is two plain words: sly, for clever, and brick, for the thing you build with. Sly means clever here, never dishonest.</p>
-    </div>
-  </section>
-
-  <section class="sec" id="contact" data-lane="home" data-form="home" aria-labelledby="h-contact">
-    <div class="in">
-      <p class="label reveal"><span class="chip"></span>Contact</p>
-      <h2 id="h-contact" class="reveal" style="--d:1">Write to us.</h2>
-      <p class="lead reveal" style="--d:2">Tell us which lane you need — a pentest, a defense audit, or research against your stack — and when you need it. We reply within a business day.</p>
-      <div class="actions reveal" style="--d:3">
-        <a class="btn" href="./engage.html">Start an engagement</a>
-      </div>
-      <p class="mail reveal" style="--d:3">bisht@slybrick.com</p>
-      <p class="note reveal">Not sure what fits? Send the address and one sentence about the product, and we will tell you what we would test first. Testing happens only under a signed scope and authorization — nothing on this site is permission to test anything.</p>
-    </div>
-  </section>
-
-</main>
-
-<footer class="foot">
-  <div class="in">
-    <img class="mark" src="assets/slybrick-mark-reversed.svg" width="64" height="52" alt="">
-    <p class="tag">One clever brick.</p>
-    <p class="fine">&copy; 2026 Slybrick. Run by Aditya Bisht, India.</p>
-    <p class="fine">Findings reach the owner first, and publish only with their leave.</p>
-    <nav class="legal" aria-label="Legal">
-      <a href="./privacy.html">Privacy</a>
-      <a href="./terms.html">Terms</a>
-      <a href="./disclosure.html">Disclosure</a>
-      <a href="https://bishtsec.com" rel="noopener">bishtsec.com</a>
-    </nav>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="w">
+  <a class="name" href="./">Slybrick</a>
+  <nav class="desk" aria-label="Main"><ul class="menu"><li><a href="./services/">Services</a><ul><li><a href="./services/new-seller-setup/">New seller setup</a></li><li><a href="./services/product-listings/">Product listings</a></li><li><a href="./services/listing-repair/">Listing repair</a></li><li><a href="./services/store-management/">Store management</a></li><li><a href="./services/advertising/">Walmart ads</a></li><li><a href="./services/shipping-and-wfs/">Shipping and WFS</a></li></ul></li><li><a href="./how-it-works/">How it works</a></li><li><a href="./pricing/">Pricing</a></li><li><a href="./guides/">Guides</a></li><li><a href="./about/">About</a></li><li><a href="./contact/">Contact</a></li></ul></nav>
+  <a class="btn" href="./contact/?topic=check">Free store check</a>
+  <details class="mob"><summary>Menu</summary><nav aria-label="Mobile"><a href="./services/">Services</a><a class="sub" href="./services/new-seller-setup/">New seller setup</a><a class="sub" href="./services/product-listings/">Product listings</a><a class="sub" href="./services/listing-repair/">Listing repair</a><a class="sub" href="./services/store-management/">Store management</a><a class="sub" href="./services/advertising/">Walmart ads</a><a class="sub" href="./services/shipping-and-wfs/">Shipping and WFS</a><a href="./how-it-works/">How it works</a><a href="./pricing/">Pricing</a><a href="./guides/">Guides</a><a href="./questions/">Questions</a><a href="./about/">About</a><a href="./contact/">Contact</a><a class="btn" href="./contact/?topic=check">Free store check</a></nav></details>
+</div></header>
+<main id="main">
+<div class="open"><div class="w">
+  <div class="say"><h1>Walmart shoppers can only buy what you’ve listed.</h1>
+  <p>We run Walmart.com stores for small brands. We add the products that are missing, fix the pages that are wrong and watch the orders.</p>
+  <div class="act"><a class="btn" href="./contact/?topic=check">Get a free store check</a><a href="./contact/?topic=call">Book a call</a></div></div>
+  <div class="who"><img src="./assets/keeper.webp" alt="A smiling shop owner in a green shirt and canvas apron, holding a cast iron skillet" width="518" height="784">
+    <div class="tag check"><b>Store check</b><ul><li>10-inch skillet <span class="good">Live</span></li><li>12-inch skillet <span class="bad">Missing</span></li><li>Dutch oven <span class="bad">Missing</span></li><li>Glass lid <span class="bad">Missing</span></li></ul><a href="#work">See the whole example</a></div>
+    <div class="tag item"><img src="./assets/pan-bread.webp" alt="" width="64" height="64"><div><b>12-inch skillet</b><span>$49.00</span><span class="good">Added to Walmart</span></div></div>
   </div>
-</footer>
-<svg id="strip" aria-hidden="true" shape-rendering="crispEdges"></svg>
+</div></div>
 
-<!-- three.js r149 (MIT), UMD build vendored in this folder so the site opens straight from disk -->
-<script src="three.min.js"></script>
-<script src="scene.js"></script>
-<script src="site.js"></script>
-<script src="engage-config.js" defer></script>
-<script src="track.js" defer></script>
+<section class="does"><div class="w g">
+  <div class="say"><h2>Listing ten products is easy. Keeping eighty of them right is a job.</h2><p>We do that job. Hand over one part of it, or the whole store.</p></div>
+  <ul class="list"><li><a href="./services/new-seller-setup/"><b>New seller setup</b><span>Papers, application and store settings</span></a></li><li><a href="./services/product-listings/"><b>Product listings</b><span>The products that are missing, written and added</span></a></li><li><a href="./services/listing-repair/"><b>Listing repair</b><span>Wrong sizes, messy titles, unpublished items</span></a></li><li><a href="./services/store-management/"><b>Store management</b><span>Stock, prices and late orders, checked every week</span></a></li><li><a href="./services/advertising/"><b>Walmart ads</b><span>Sponsored Products, with a limit you set</span></a></li><li><a href="./services/shipping-and-wfs/"><b>Shipping and WFS</b><span>Ship it yourself or let Walmart ship it</span></a></li></ul>
+</div></section>
+
+<section class="job" id="work"><div class="w">
+  <div class="g"><div class="intro"><h2>One brand, start to finish</h2><p>This cookware brand is made up, and so are its numbers. The work is what you would get from us.</p></div></div>
+  <div class="g step"><div class="t"><h3>First, what is missing</h3><p>We compare your website with your Walmart store, product by product. This part is free.</p></div><div class="x"><div class="sheet" tabindex="0" role="region" aria-label="Made-up cookware brand, 8 of its products"><table><caption>Made-up cookware brand, 8 of its products</caption><thead><tr><th scope="col">Product</th><th scope="col">Own website</th><th scope="col">On Walmart</th><th scope="col">What we do</th></tr></thead><tbody><tr><td data-h="Product">10-inch skillet</td><td class=n data-h="Own website">$38</td><td data-h="On Walmart"><span class="bad">Live, 1 photo, no size</span></td><td data-h="What we do">Rewrite the page</td></tr><tr><td data-h="Product">12-inch skillet</td><td class=n data-h="Own website">$49</td><td data-h="On Walmart"><span class="bad">Missing</span></td><td data-h="What we do">Add</td></tr><tr><td data-h="Product">Square griddle</td><td class=n data-h="Own website">$42</td><td data-h="On Walmart"><span class="bad">Live, says 10 inches, is 11</span></td><td data-h="What we do">Correct the size</td></tr><tr><td data-h="Product">5-quart Dutch oven</td><td class=n data-h="Own website">$89</td><td data-h="On Walmart"><span class="bad">Missing</span></td><td data-h="What we do">Add</td></tr><tr><td data-h="Product">Glass lid, 10-inch</td><td class=n data-h="Own website">$18</td><td data-h="On Walmart"><span class="bad">Missing</span></td><td data-h="What we do">Add, and link it to the skillet</td></tr><tr><td data-h="Product">Skillet with lid</td><td class=n data-h="Own website">$52</td><td data-h="On Walmart"><span class="bad">Missing</span></td><td data-h="What we do">Add as its own item, with its own code</td></tr><tr><td data-h="Product">Handle cover</td><td class=n data-h="Own website">$9</td><td data-h="On Walmart"><span class="bad">Unpublished</span></td><td data-h="What we do">Read Walmart's reason, fix it, send it again</td></tr><tr><td data-h="Product">Pan scrapers, set of 2</td><td class=n data-h="Own website">$7</td><td data-h="On Walmart"><span class="bad">Missing</span></td><td data-h="What we do">Add</td></tr></tbody></table></div></div></div>
+  <div class="g step"><div class="t"><h3>Then, the pages</h3><p>We rewrite the weak ones and add the missing ones. You read each page before it goes live.</p></div><div class="x"><div class="pages"><div><h4>Before</h4><div class="pg old"><img src="./assets/pan-white.webp" alt="The only photo on the old page: the skillet on white" width="800" height="800" loading="lazy">
+<p class="ttl">Cast Iron Pan Black HEAVY DUTY Kitchen Cookware Skillet Frying Pan 10in BEST</p><dl><dt>Size</dt><dd class="bad">Not given</dd><dt>Material</dt><dd class="bad">Metal</dd><dt>Photos</dt><dd class="bad">1</dd><dt>In the box</dt><dd class="bad">Not given</dd></dl></div></div><div><h4>After</h4><div class="pg new"><div class="shots"><img src="./assets/pan-white.webp" alt="The skillet on a white background" width="800" height="800" loading="lazy"><img src="./assets/pan-hand.webp" alt="A hand holding the skillet, to show its size" width="600" height="600" loading="lazy"><img src="./assets/pan-eggs.webp" alt="Three eggs frying in the skillet" width="600" height="600" loading="lazy"><img src="./assets/pan-bread.webp" alt="Cornbread baked in the skillet" width="600" height="600" loading="lazy"></div>
+<div><p class="ttl">Cast iron skillet, 10 inch, pre-seasoned, for stove, oven and campfire</p><p class="cost">$38.00</p>
+<ul><li>10 inches across the top, 8 inches at the base</li><li>Fits two chicken breasts or a round of cornbread</li><li>Works on gas, electric and induction, in the oven and over a campfire</li><li>Seasoned with vegetable oil and ready to use</li><li>Wash by hand and dry it straight away</li></ul>
+<dl><dt>Material</dt><dd>Cast iron</dd><dt>Weight</dt><dd>5 lb</dd><dt>Dishwasher safe</dt><dd>No</dd><dt>In the box</dt><dd>1 skillet</dd></dl></div></div></div></div></div></div>
+  <div class="g step"><div class="t"><h3>After that, one page a month</h3><p>What sold, what went wrong, and what we do next.</p></div><div class="x"><div class="pair"><div class="paper"><h4>November, one page</h4><table><tbody><tr><td>Orders</td><td>214</td></tr><tr><td>Sales</td><td>$8,930</td></tr><tr><td>Shipped late</td><td class="bad">2</td></tr><tr><td>Returned</td><td>5</td></tr></tbody></table>
+<h5>What changed</h5><p>The 12-inch skillet went live on the 4th and sold 31. The griddle page now shows the right size.</p>
+<h5>What went wrong</h5><p>Two orders left a day late on the 23rd. Three of the returns were the glass lid, cracked in the mail.</p>
+<h5>Next month</h5><p>Try a thicker box for the lid. Add the two Dutch oven colors.</p></div><img src="./assets/table.webp" alt="Two people going through printed product photos at an office table" width="1248" height="832" loading="lazy"></div></div></div>
+</div></section>
+
+<section class="shot"><img src="./assets/packing.webp" alt="A woman with short white hair taping a carton shut beside a stack of cast iron pans" width="1248" height="832" loading="lazy">
+  <div class="w g"><h2>You still make it, and you still ship it.</h2><div><p>Or send stock to Walmart’s warehouses and let them ship. We work out which is cheaper, one product at a time. <a href="./services/shipping-and-wfs/">How we compare them</a></p></div></div>
+</section>
+
+<section class="deal"><div class="w g">
+  <h2>This service is new, so the first three brands pay nothing.</h2>
+  <div class="r"><p>We put five of your listings live. You pay us nothing for them.</p><p>In return you write an honest review, good or bad, and let us show the before and after.</p><div class="act"><a class="btn" href="./contact/?topic=first-three">Ask for a place</a><a href="./pricing/">What it costs later</a></div></div>
+</div></section>
+
+<section class="read"><div class="w g"><h2>If you’d rather do it yourself</h2><ul><li><a href="./guides/before-you-apply/">What to have ready before you apply</a><p>The papers and product codes Walmart asks for.</p></li><li><a href="./guides/better-listings/">How to write a listing shoppers can use</a><p>Titles, key features and photos.</p></li><li><a href="./guides/wfs-or-own-shipping/">WFS or your own shipping?</a><p>What each one costs and when it makes sense.</p></li><li><a href="./guides/safe-agency-access/">How to give an agency safe access</a><p>Which role to choose, and how to remove it later.</p></li></ul></div></section>
+</main>
+<footer class="foot"><div class="w">
+  <div class="g">
+    <div class="c"><a class="mail" href="mailto:bisht@slybrick.com">bisht@slybrick.com</a><p>Send us your website and your Walmart store link. We reply within a business day.</p></div>
+    <div class="k"><h2>Services</h2><ul><li><a href="./services/new-seller-setup/">New seller setup</a></li><li><a href="./services/product-listings/">Product listings</a></li><li><a href="./services/listing-repair/">Listing repair</a></li><li><a href="./services/store-management/">Store management</a></li><li><a href="./services/advertising/">Walmart ads</a></li><li><a href="./services/shipping-and-wfs/">Shipping and WFS</a></li></ul></div>
+    <div class="k"><h2>Slybrick</h2><ul><li><a href="./about/">About</a></li><li><a href="./how-it-works/">How it works</a></li><li><a href="./pricing/">Pricing</a></li><li><a href="./contact/">Contact</a></li><li><a href="./contact/?topic=call">Book a call</a></li></ul></div>
+    <div class="k"><h2>Help</h2><ul><li><a href="./questions/">Questions</a></li><li><a href="./guides/">Guides</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Slybrick</span><a href="./privacy/">Privacy policy</a><a href="./terms/">Terms of service</a><a href="./accessibility/">Accessibility</a><a href="./sitemap/">Sitemap</a></div>
+  <p class="fine">Slybrick is independent. Walmart is a trademark of Walmart Inc., which does not sponsor or endorse this site. Our photos are AI-generated, and the people in them are not clients or staff.</p>
+</div></footer>
+<script src="./assets/site.js?v=13" defer></script>
 </body>
 </html>
